@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+httpx
+
+# Optional: Only needed if using Selenium fallback
+# selenium
+# webdriver-manager

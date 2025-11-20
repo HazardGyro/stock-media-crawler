@@ -1,0 +1,504 @@
+
+============================================================
+NEW SEARCH REQUEST
+Query: nature
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 226410.4 (L:6478, D:2207737, V:3693332)
+  #2: Pixabay - Score: 37754.2 (L:1005, D:369699, V:482793)
+  #3: Pixabay - Score: 30612.9 (L:591, D:300953, V:340327)
+  #4: Pixabay - Score: 15135.8 (L:529, D:147968, V:180341)
+  #5: Pixabay - Score: 12957.3 (L:186, D:127611, V:140431)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: sunset
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 252505.9 (L:4728, D:2476445, V:3442965)
+  #2: Pixabay - Score: 76623.2 (L:1797, D:751711, V:912961)
+  #3: Pixabay - Score: 62484.3 (L:1307, D:613372, V:754985)
+  #4: Pixabay - Score: 55348.1 (L:611, D:545605, V:604310)
+  #5: Pixabay - Score: 43473.8 (L:427, D:428871, V:458598)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: mountain
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 40532.8 (L:1116, D:395330, V:664970)
+  #2: Pixabay - Score: 40298.9 (L:2735, D:387838, V:694636)
+  #3: Pixabay - Score: 33535.1 (L:1407, D:325875, V:525489)
+  #4: Pixabay - Score: 27593.0 (L:1310, D:267722, V:427847)
+  #5: Pixabay - Score: 13817.3 (L:526, D:134625, V:197031)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: ball
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 73101.2 (L:910, D:717509, V:1077323)
+  #2: Pixabay - Score: 25100.7 (L:385, D:246006, V:384603)
+  #3: Pixabay - Score: 23637.7 (L:312, D:232308, V:313280)
+  #4: Pixabay - Score: 16596.9 (L:558, D:162032, V:226307)
+  #5: Pixabay - Score: 16299.4 (L:570, D:159240, V:204420)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: car
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 44
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 14
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 44 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 65093.8 (L:1000, D:639604, V:833430)
+  #2: Pixabay - Score: 22588.2 (L:360, D:221945, V:285722)
+  #3: Pixabay - Score: 17265.7 (L:250, D:169706, V:220100)
+  #4: Pixabay - Score: 17204.0 (L:318, D:168987, V:209880)
+  #5: Pixabay - Score: 17175.5 (L:399, D:168108, V:245023)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 44 results
+  Pixabay: 15
+  Unsplash: 14
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: middle age man, white background
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 34
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 4
+
+=== AFTER DEDUP ===
+Total unique results: 34
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 4
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 34 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 8069.3 (L:249, D:79045, V:90108)
+  #2: Pixabay - Score: 7571.2 (L:233, D:73839, V:117389)
+  #3: Pixabay - Score: 7440.4 (L:187, D:72643, V:119964)
+  #4: Pixabay - Score: 3538.1 (L:93, D:34696, V:40612)
+  #5: Pixabay - Score: 2973.1 (L:63, D:29179, V:36290)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 34 results
+  Pixabay: 15
+  Unsplash: 4
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: stock image middle age man
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 26633.6 (L:774, D:260625, V:338862)
+  #2: Pixabay - Score: 23932.6 (L:538, D:234993, V:271910)
+  #3: Pixabay - Score: 11253.9 (L:630, D:108724, V:192455)
+  #4: Pixabay - Score: 7246.7 (L:432, D:70220, V:95081)
+  #5: Pixabay - Score: 6402.4 (L:269, D:62471, V:74594)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: apple
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 43975.8 (L:918, D:430762, V:624206)
+  #2: Pixabay - Score: 26495.2 (L:1297, D:256903, V:415804)
+  #3: Pixabay - Score: 16300.2 (L:680, D:158569, V:239274)
+  #4: Pixabay - Score: 15977.6 (L:163, D:157340, V:194697)
+  #5: Pixabay - Score: 14079.3 (L:398, D:137614, V:198485)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: iphone
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 70452.7 (L:849, D:694112, V:786767)
+  #2: Pixabay - Score: 47179.9 (L:499, D:465004, V:529831)
+  #3: Pixabay - Score: 42773.0 (L:1571, D:416266, V:675106)
+  #4: Pixabay - Score: 31603.4 (L:479, D:310542, V:405541)
+  #5: Pixabay - Score: 29517.0 (L:697, D:289492, V:358674)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: apple
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 43975.8 (L:918, D:430762, V:624206)
+  #2: Pixabay - Score: 26495.2 (L:1297, D:256903, V:415804)
+  #3: Pixabay - Score: 16300.2 (L:680, D:158569, V:239274)
+  #4: Pixabay - Score: 15977.6 (L:163, D:157340, V:194697)
+  #5: Pixabay - Score: 14079.3 (L:398, D:137614, V:198485)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: oranges
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 19073.2 (L:523, D:186633, V:253049)
+  #2: Pixabay - Score: 17052.8 (L:674, D:165160, V:334576)
+  #3: Pixabay - Score: 14786.2 (L:965, D:141676, V:329150)
+  #4: Pixabay - Score: 9603.2 (L:173, D:94439, V:107413)
+  #5: Pixabay - Score: 9067.8 (L:474, D:87817, V:143859)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: construction worker
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 22894.8 (L:580, D:223717, V:349130)
+  #2: Pixabay - Score: 3299.9 (L:97, D:32216, V:49210)
+  #3: Pixabay - Score: 2512.6 (L:110, D:24298, V:49753)
+  #4: Pixabay - Score: 2163.2 (L:79, D:21068, V:32654)
+  #5: Pixabay - Score: 1111.1 (L:14, D:10920, V:14945)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: sky scrapper
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 161709.0 (L:1625, D:1593773, V:1844154)
+  #2: Pixabay - Score: 62394.2 (L:2052, D:608966, V:882020)
+  #3: Pixabay - Score: 51595.4 (L:3129, D:496123, V:1044381)
+  #4: Pixabay - Score: 13945.7 (L:890, D:134614, V:217301)
+  #5: Pixabay - Score: 13098.2 (L:363, D:128250, V:164263)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
+
+============================================================
+NEW SEARCH REQUEST
+Query: new york
+Media type: MediaType.IMAGE
+Limit: 100
+
+=== BEFORE DEDUP ===
+Total results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== AFTER DEDUP ===
+Total unique results: 45
+  Pexels: 15
+  Pixabay: 15
+  Unsplash: 15
+
+=== CALCULATING QUALITY SCORES ===
+Quality scores calculated for 45 items
+
+=== AFTER QUALITY SORT ===
+Top 5 results by quality:
+  #1: Pixabay - Score: 78423.7 (L:796, D:772884, V:896506)
+  #2: Pixabay - Score: 10001.6 (L:248, D:97977, V:129477)
+  #3: Pixabay - Score: 2458.1 (L:83, D:24017, V:31535)
+  #4: Unsplash - Score: 1097.4 (L:3658, D:None, V:None)
+  #5: Unsplash - Score: 1002.9 (L:3343, D:None, V:None)
+
+=== FINAL RESULTS (limit=100) ===
+Returning: 45 results
+  Pixabay: 15
+  Unsplash: 15
+  Pexels: 15
+============================================================
