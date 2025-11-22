@@ -20,9 +20,42 @@ dist/
 build/
 
 # Environment variables
-# .env
+.env
 .env.local
 .env.production
+backend/.env
+backend/.env.local
+
+# Debug and test files
+backend/search_debug.txt
+backend/search_log.txt
+backend/api_test*.txt
+backend/test_output.txt
+backend/test_results.txt
+backend/error_log.txt
+backend/models.txt
+backend/api_status.txt
+*.log
+
+# Test scripts
+backend/test_*.py
+backend/list_*.py
+backend/read_*.py
+test_scraping.py
+
+# Documentation (keeping only README.md)
+BEFORE_AFTER.md
+COMPLETE.md
+DEPLOYMENT_*.md
+DEPLOY_NOW.md
+FINAL_STATUS.md
+GITHUB_ACTIONS.md
+OPTIMIZATION_SUMMARY.md
+PERFORMANCE_GUIDE.md
+QUICK_START.md
+START_HERE_DEPLOYMENT.md
+VISUAL_DEPLOYMENT_GUIDE.md
+DEPLOYMENT_READY.txt
 
 # IDE
 .vscode/
@@ -36,3 +69,7 @@ Thumbs.db
 
 # Test files
 test_scraping.py
+
+# Generated JSON files
+backend/api_response.json
+backend/search_results.json

@@ -1,8 +1,0 @@
-Total results: 45
-
-Results by source:
-  Pexels: 15 results
-  Pixabay: 15 results
-  Unsplash: 15 results
-
-Unsplash found: YES

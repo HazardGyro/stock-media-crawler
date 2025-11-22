@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import SearchBar from './components/SearchBar';
 import MediaCard from './components/MediaCard';
-import ImageModal from './components/ImageModal';
+import MediaModal from './components/MediaModal';
 import LoadingSkeleton from './components/LoadingSkeleton';
 import ProgressBar from './components/ProgressBar';
 
@@ -9,8 +9,9 @@ function App() {
   const [results, setResults] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
   const [hasSearched, setHasSearched] = useState(false);
-  const [selectedImage, setSelectedImage] = useState(null);
+  const [selectedMedia, setSelectedMedia] = useState(null);
   const [currentSlide, setCurrentSlide] = useState(0);
+  const [mediaType, setMediaType] = useState('image');
 
   const sampleImages = [
     'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80',
@@ -32,7 +33,7 @@ function App() {
 
   const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
-  const handleSearch = async (query) => {
+  const handleSearch = async (query, selectedMediaType) => {
     setIsLoading(true);
     setHasSearched(true);
     setSearchQuery(query);
@@ -44,7 +45,11 @@ function App() {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ query, limit: 100 }),
+        body: JSON.stringify({
+          query,
+          media_type: selectedMediaType,
+          limit: 100
+        }),
       });
       const data = await response.json();
       setResults(data);
@@ -70,15 +75,15 @@ function App() {
             </div>
           </div>
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-3">
-            Search <span className="font-semibold text-purple-600">Pexels</span>, <span className="font-semibold text-green-600">Pixabay</span>, and <span className="font-semibold text-orange-600">Unsplash</span> simultaneously
+            Search images & videos from multiple free sources
           </p>
           <p className="text-sm text-gray-500">
-            Powered by AI • Multi-source search • Download in any format
+            Powered by AI • Multi-source search
           </p>
         </header>
 
         {/* Search Bar */}
-        <SearchBar onSearch={handleSearch} isLoading={isLoading} />
+        <SearchBar onSearch={handleSearch} isLoading={isLoading} onMediaTypeChange={setMediaType} />
 
         {/* Progress Bar */}
         <ProgressBar isActive={isLoading} />
@@ -128,7 +133,7 @@ function App() {
               <MediaCard
                 key={`${item.id}-${index}`}
                 item={item}
-                onClick={setSelectedImage}
+                onClick={setSelectedMedia}
               />
             ))}
           </div>
@@ -166,9 +171,9 @@ function App() {
                 </div>
               </div>
 
-              <h3 className="text-2xl font-bold text-gray-800 mb-3">Discover Amazing Stock Photos</h3>
+              <h3 className="text-2xl font-bold text-gray-800 mb-3">Discover Amazing Stock Media</h3>
               <p className="text-gray-600 mb-6 max-w-xl mx-auto">
-                Search across multiple platforms instantly. Find the perfect image for your project.
+                Search images & videos across multiple platforms instantly.
               </p>
 
               <div className="flex flex-wrap justify-center gap-2 mb-8">
@@ -204,13 +209,13 @@ function App() {
 
         {/* Footer */}
         <footer className="mt-16 text-center text-gray-500 text-sm fade-in">
-          <p>Made with ❤️ using AI • Searching Pexels, Pixabay & Unsplash</p>
+          <p>Made with ❤️ using AI • Images & Videos from Pexels, Pixabay & Unsplash</p>
         </footer>
       </div>
 
-      {/* Image Modal */}
-      {selectedImage && (
-        <ImageModal item={selectedImage} onClose={() => setSelectedImage(null)} />
+      {/* Media Modal */}
+      {selectedMedia && (
+        <MediaModal item={selectedMedia} onClose={() => setSelectedMedia(null)} />
       )}
     </div>
   );

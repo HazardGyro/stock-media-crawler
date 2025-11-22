@@ -3,6 +3,7 @@ uvicorn
 pydantic
 python-dotenv
 httpx
+google-generativeai
 
 # Optional: Only needed if using Selenium fallback
 # selenium

@@ -35,6 +35,10 @@ dedup_service = DedupService()
 def read_root():
     return {"message": "AI Stock Media Search API is running"}
 
+@app.get("/suggestions")
+async def get_suggestions(query: str):
+    return ai_service.get_suggestions(query)
+
 @app.post("/search", response_model=List[MediaItem])
 async def search_media(request: SearchRequest):
     log_file = "search_debug.txt"

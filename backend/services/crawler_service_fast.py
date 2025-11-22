@@ -5,6 +5,7 @@ from models.media import MediaItem, MediaType
 import os
 from dotenv import load_dotenv
 
+
 load_dotenv()
 
 class FastCrawlerService:
@@ -20,24 +21,34 @@ class FastCrawlerService:
         self.pexels_api_key = os.getenv("PEXELS_API_KEY", "")
         self.pixabay_api_key = os.getenv("PIXABAY_API_KEY", "")
         self.unsplash_api_key = os.getenv("UNSPLASH_ACCESS_KEY", "")
+
         
         # Debug: Show which APIs are configured
         print("API Keys Status:")
         print(f"  Pexels: {'Configured' if self.pexels_api_key else 'Missing'}")
         print(f"  Pixabay: {'Configured' if self.pixabay_api_key else 'Missing'}")
         print(f"  Unsplash: {'Configured' if self.unsplash_api_key else 'Missing'}")
+
         
     async def search_all(self, query: str, media_type: MediaType) -> List[MediaItem]:
         """Search all sources concurrently for maximum speed"""
         async with httpx.AsyncClient(timeout=10.0) as client:
             tasks = []
             
-            if self.pexels_api_key:
-                tasks.append(self._search_pexels(client, query, media_type))
-            if self.pixabay_api_key:
-                tasks.append(self._search_pixabay(client, query, media_type))
-            if self.unsplash_api_key and media_type == MediaType.IMAGE:
-                tasks.append(self._search_unsplash(client, query))
+            # Route to appropriate search methods based on media type
+            if media_type == MediaType.IMAGE:
+                if self.pexels_api_key:
+                    tasks.append(self._search_pexels(client, query, media_type))
+                if self.pixabay_api_key:
+                    tasks.append(self._search_pixabay(client, query, media_type))
+                if self.unsplash_api_key:
+                    tasks.append(self._search_unsplash(client, query))
+            elif media_type == MediaType.VIDEO:
+                if self.pexels_api_key:
+                    tasks.append(self._search_pexels(client, query, media_type))
+                if self.pixabay_api_key:
+                    tasks.append(self._search_pixabay(client, query, media_type))
+
                 
             # Run all searches concurrently
             results = await asyncio.gather(*tasks, return_exceptions=True)

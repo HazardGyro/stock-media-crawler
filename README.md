@@ -1,163 +1,318 @@
-# 🎬 Stock Media Crawler
+# Stock Media AI Search Engine
 
-An AI-powered web application that searches and aggregates stock videos and images from multiple free sources (Pexels, Pixabay, Unsplash) based on natural language queries.
+A modern, AI-powered stock media search application that aggregates images and videos from multiple free sources (Pexels, Pixabay, Unsplash) with intelligent query expansion and autocomplete suggestions powered by Google Gemini.
 
-## ⚡ Performance
+## 🎯 Project Overview
 
-**NEW**: Optimized for **10-20x faster searches** using official APIs instead of web scraping!
-- Search time: **1-3 seconds** (down from 30-60 seconds)
-- Higher quality results with better metadata
-- More reliable and stable
+This is a full-stack web application that provides:
+- **Multi-source search**: Searches across Pexels, Pixabay, and Unsplash simultaneously
+- **AI-powered query expansion**: Uses Google Gemini to expand user queries into multiple visually descriptive search terms
+- **Smart autocomplete**: Google Suggest-style autocomplete with AI-generated suggestions
+- **Intelligent deduplication**: Removes duplicate results across sources
+- **Quality scoring**: Ranks results based on likes, downloads, and views
+- **Modern UI**: Beautiful, responsive interface with smooth animations
 
-📖 **See [PERFORMANCE_GUIDE.md](PERFORMANCE_GUIDE.md) for setup instructions**
+## 🏗️ Architecture
 
-## 🌐 Deploy & Share
+### Backend (FastAPI)
+- **Framework**: FastAPI (Python)
+- **APIs Used**: 
+  - Pexels API (images & videos)
+  - Pixabay API (images & videos)
+  - Unsplash API (images only)
+  - Google Gemini API (AI query expansion & suggestions)
+- **Key Features**:
+  - Concurrent API calls for fast results
+  - Smart deduplication algorithm
+  - Quality-based result ranking
+  - AI-powered query expansion with fallback logic
+  - Real-time autocomplete suggestions
 
-Want to share your app with the world? Deploy it for **FREE**!
-
-🚀 **[DEPLOY_NOW.md](DEPLOY_NOW.md)** - Quick deployment steps (15 minutes)  
-📊 **[DEPLOYMENT_ARCHITECTURE.md](DEPLOYMENT_ARCHITECTURE.md)** - How it works  
-📖 **[DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)** - Comprehensive guide with all options
-
-## 🚀 Quick Start
-
-### First Time Setup (Performance Mode)
-
-1. **Run the setup script:**
-   ```powershell
-   .\setup-fast.ps1
-   ```
-
-2. **Get free API keys** (takes ~5 minutes):
-   - [Pexels API](https://www.pexels.com/api/) - 200 requests/hour
-   - [Pixabay API](https://pixabay.com/api/docs/) - 100 requests/minute
-   - [Unsplash API](https://unsplash.com/developers) - 50 requests/hour
-
-3. **Add API keys to `backend\.env`**
-
-4. **Start the application:**
-   ```powershell
-   .\start.ps1
-   ```
-
-### Running the Application
-
-Simply run:
-```powershell
-.\start.ps1
-```
-
-This will automatically:
-- Start the backend server on port 8000
-- Start the frontend server on port 5173
-- Open the application in your browser
-
-## 📋 Prerequisites
-
-- **Python 3.8+** (for backend)
-- **Node.js 16+** (for frontend)
-- **API Keys** (free - see setup above)
-
-## 🛠️ Manual Setup
-
-### Backend Setup
-```powershell
-cd backend
-python -m venv venv
-.\venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-cp .env.example .env
-# Edit .env and add your API keys
-```
-
-### Frontend Setup
-```powershell
-cd frontend
-npm install
-```
-
-### Manual Start
-
-#### Backend (Terminal 1)
-```powershell
-cd backend
-.\venv\Scripts\Activate.ps1
-python -m uvicorn main:app --reload --host 0.0.0.0 --port 8000
-```
-
-#### Frontend (Terminal 2)
-```powershell
-cd frontend
-npm run dev
-```
-
-Then open http://localhost:5173 in your browser.
-
-## 🌐 Application URLs
-
-- **Frontend**: http://localhost:5173
-- **Backend API**: http://localhost:8000
-- **API Docs**: http://localhost:8000/docs
-
-## 🎯 Features
-
-- ⚡ **Blazing fast** concurrent API searches
-- 🔍 Multi-source aggregation (Pexels, Pixabay, Unsplash)
-- 🎨 Modern, responsive UI with glassmorphism design
-- 🚀 Real-time search with progress tracking
-- 📦 Automatic deduplication
-- 🖼️ Support for both images and videos
-- 💾 Download media directly
-- 🎭 Image preview modal
+### Frontend (React + Vite)
+- **Framework**: React 19 with Vite
+- **Styling**: Tailwind CSS with custom glassmorphism effects
+- **Key Features**:
+  - Responsive masonry grid layout
+  - Smooth fade-in/fade-out transitions
+  - Debounced autocomplete (500ms)
+  - Modal preview for images/videos
+  - Download functionality
+  - Loading states with skeleton screens
 
 ## 📁 Project Structure
 
 ```
-.
-├── backend/                    # FastAPI backend
-│   ├── models/                # Pydantic models
-│   ├── services/              # Business logic
-│   │   ├── crawler_service_fast.py  # Fast API-based crawler
-│   │   └── crawler_service.py       # Legacy Selenium crawler
-│   ├── .env.example          # Environment variables template
-│   └── main.py               # API endpoints
-├── frontend/                  # React + Vite frontend
-│   └── src/                  # Source files
-├── PERFORMANCE_GUIDE.md      # Detailed optimization guide
-├── setup-fast.ps1           # Automated setup script
-└── start.ps1                # Application startup script
+stock-media-crawler/
+├── backend/
+│   ├── main.py                 # FastAPI application entry point
+│   ├── requirements.txt        # Python dependencies
+│   ├── runtime.txt            # Python version for deployment
+│   ├── Procfile               # Render deployment config
+│   ├── .env.example           # Environment variables template
+│   ├── models/
+│   │   └── media.py           # Pydantic models (MediaItem, SearchRequest)
+│   └── services/
+│       ├── ai_service.py      # Gemini AI integration
+│       ├── crawler_service_fast.py  # Multi-source API crawler
+│       └── dedup_service.py   # Deduplication logic
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx            # Main application component
+│   │   ├── index.css          # Global styles + Tailwind
+│   │   └── components/
+│   │       ├── SearchBar.jsx  # Search input with autocomplete
+│   │       ├── MediaCard.jsx  # Individual media item card
+│   │       ├── MediaModal.jsx # Full-screen preview modal
+│   │       ├── VideoPlayer.jsx # Video playback component
+│   │       ├── LoadingSkeleton.jsx # Loading state UI
+│   │       └── ProgressBar.jsx # Search progress indicator
+│   ├── package.json
+│   └── vite.config.js
+└── README.md
 ```
 
-## 🔧 Troubleshooting
+## 🚀 Local Development Setup
+
+### Prerequisites
+- Python 3.11+
+- Node.js 18+
+- API Keys for:
+  - [Pexels](https://www.pexels.com/api/)
+  - [Pixabay](https://pixabay.com/api/docs/)
+  - [Unsplash](https://unsplash.com/developers)
+  - [Google Gemini](https://ai.google.dev/)
+
+### Backend Setup
+
+1. **Navigate to backend directory**:
+   ```bash
+   cd backend
+   ```
+
+2. **Create virtual environment**:
+   ```bash
+   python -m venv venv
+   venv\Scripts\activate  # Windows
+   source venv/bin/activate  # Mac/Linux
+   ```
+
+3. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Configure environment variables**:
+   ```bash
+   cp .env.example .env
+   ```
+   Then edit `.env` and add your API keys:
+   ```
+   PEXELS_API_KEY=your_actual_key
+   PIXABAY_API_KEY=your_actual_key
+   UNSPLASH_ACCESS_KEY=your_actual_key
+   GEMINI_API_KEY=your_actual_key
+   ```
+
+5. **Run the backend**:
+   ```bash
+   python main.py
+   ```
+   Backend will run on `http://localhost:8000`
+
+### Frontend Setup
+
+1. **Navigate to frontend directory**:
+   ```bash
+   cd frontend
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+   Frontend will run on `http://localhost:5173`
+
+## 🌐 Deployment
+
+### Backend Deployment (Render)
+
+1. **Create a new Web Service** on [Render](https://render.com)
+2. **Connect your GitHub repository**
+3. **Configure the service**:
+   - **Build Command**: `pip install -r requirements.txt`
+   - **Start Command**: `uvicorn main:app --host 0.0.0.0 --port $PORT`
+   - **Root Directory**: `backend`
+4. **Add environment variables** in Render dashboard:
+   - `PEXELS_API_KEY`
+   - `PIXABAY_API_KEY`
+   - `UNSPLASH_ACCESS_KEY`
+   - `GEMINI_API_KEY`
+5. **Deploy** - Render will automatically deploy on git push
+
+### Frontend Deployment (Render)
+
+1. **Create a new Static Site** on Render
+2. **Connect your GitHub repository**
+3. **Configure the service**:
+   - **Build Command**: `npm install && npm run build`
+   - **Publish Directory**: `dist`
+   - **Root Directory**: `frontend`
+4. **Add environment variable**:
+   - `VITE_API_URL`: Your backend URL (e.g., `https://your-backend.onrender.com`)
+5. **Deploy**
+
+## 🔑 API Keys & Environment Variables
+
+### Required Environment Variables
+
+**Backend** (`backend/.env`):
+- `PEXELS_API_KEY`: Get from [Pexels API](https://www.pexels.com/api/)
+- `PIXABAY_API_KEY`: Get from [Pixabay API](https://pixabay.com/api/docs/)
+- `UNSPLASH_ACCESS_KEY`: Get from [Unsplash Developers](https://unsplash.com/developers)
+- `GEMINI_API_KEY`: Get from [Google AI Studio](https://ai.google.dev/)
+
+**Frontend** (Render environment variable):
+- `VITE_API_URL`: Your deployed backend URL
+
+### Security Notes
+- ⚠️ **NEVER commit `.env` files to git**
+- ✅ `.env` is already in `.gitignore`
+- ✅ Use `.env.example` as a template
+- ✅ Add real keys only in Render dashboard for production
+
+## 🧠 AI Features
+
+### 1. Query Expansion
+When a user searches for "sunset", the AI expands it to:
+- "sunset city skyline"
+- "golden hour sunset"
+- "sunset ocean waves"
+
+This increases result diversity and relevance.
+
+### 2. Autocomplete Suggestions
+As users type, the AI generates contextual suggestions:
+- User types: "sun"
+- AI suggests: "sunset beach", "sunrise mountains", "sunny day park", etc.
+
+### 3. Fallback Logic
+If Gemini API fails or is slow, the system falls back to heuristic-based expansion to ensure the app never breaks.
+
+## 🎨 Key Features Explained
+
+### Multi-Source Search
+- Searches **3 platforms simultaneously** using `asyncio.gather()`
+- Results are interleaved for diversity
+- Typical response time: 2-3 seconds for 100+ results
+
+### Deduplication
+- Compares image URLs and titles
+- Removes exact duplicates
+- Keeps highest-quality version when duplicates found
+
+### Quality Scoring
+Formula: `(likes × 0.3) + (downloads × 0.1) + (views × 0.001)`
+- Results sorted by quality score (highest first)
+- Ensures best content appears at the top
+
+### Autocomplete
+- **Debounced**: Waits 500ms after user stops typing
+- **Minimum length**: Triggers after 2 characters
+- **Smooth transitions**: 200ms fade-in/fade-out
+- **Click-outside to close**: Dismisses on blur
+
+## 🛠️ Tech Stack
+
+### Backend
+- **FastAPI**: Modern Python web framework
+- **Uvicorn**: ASGI server
+- **httpx**: Async HTTP client for API calls
+- **python-dotenv**: Environment variable management
+- **google-generativeai**: Gemini AI SDK
+
+### Frontend
+- **React 19**: Latest React with hooks
+- **Vite**: Fast build tool and dev server
+- **Tailwind CSS**: Utility-first CSS framework
+- **ESLint**: Code linting
+
+## 📊 Performance
+
+- **Search Speed**: ~2-3 seconds for 100 results
+- **Concurrent Requests**: All 3 APIs called simultaneously
+- **Caching**: Browser caches images automatically
+- **Lazy Loading**: Images load as user scrolls
+
+## 🐛 Troubleshooting
 
 ### Backend won't start
-- Make sure Python virtual environment is activated
-- Check if port 8000 is already in use
-- Verify all dependencies are installed: `pip install -r requirements.txt`
-- Ensure API keys are set in `backend\.env`
+- Check if port 8000 is available
+- Verify all API keys are set in `.env`
+- Check Python version: `python --version` (should be 3.11+)
 
-### Frontend won't start
-- Make sure Node.js is installed
-- Check if port 5173 is already in use
-- Verify dependencies: `npm install`
+### Frontend can't connect to backend
+- Verify backend is running on `http://localhost:8000`
+- Check `VITE_API_URL` in frontend (defaults to localhost:8000)
+- Check browser console for CORS errors
 
-### Slow searches or no results
-- Check that API keys are correctly set in `backend\.env`
-- Verify API keys are valid (check the backend console for errors)
-- Check your internet connection
-- Verify you haven't exceeded API rate limits
+### No search results
+- Verify API keys are valid
+- Check backend logs for API errors
+- Test individual APIs: `curl http://localhost:8000/`
 
-### Want to use without API keys?
-- See [PERFORMANCE_GUIDE.md](PERFORMANCE_GUIDE.md) for Selenium fallback instructions
-- Note: This will be 10-20x slower
+### Autocomplete not working
+- Check browser console for errors
+- Verify Gemini API key is valid
+- Fallback suggestions should still work even if Gemini fails
 
-## 📝 Notes
+## 📝 Development Notes
 
-- **Free API tiers** are generous for personal use
-- **Rate limits** are per hour/minute - the app respects these limits
-- **Production use**: Consider upgrading to paid API tiers for higher limits
-- All searches run **concurrently** for maximum speed
+### Code Organization
+- **Models** (`models/media.py`): Pydantic models for type safety
+- **Services** (`services/`): Business logic separated from routes
+- **Components** (`frontend/src/components/`): Reusable React components
 
-## 🎉 Enjoy!
+### Design Decisions
+1. **Why FastAPI?**: Async support for concurrent API calls
+2. **Why Vite?**: Faster than Create React App, better dev experience
+3. **Why Gemini?**: Free tier, good quality, fast response times
+4. **Why no database?**: Stateless design, all data from external APIs
 
-Your Stock Media Crawler is now ready to use with blazing fast performance!
+### Future Enhancements
+- [ ] User accounts and saved searches
+- [ ] Collections/favorites
+- [ ] Advanced filters (color, orientation, size)
+- [ ] Pagination for large result sets
+- [ ] Image similarity search
+
+## 📄 License
+
+This project uses free APIs and is intended for educational/personal use. Respect the terms of service for:
+- Pexels API
+- Pixabay API
+- Unsplash API
+- Google Gemini API
+
+## 🤝 Contributing
+
+This is a personal project, but suggestions are welcome! Key areas for improvement:
+- Additional media sources
+- Better AI prompts for query expansion
+- UI/UX enhancements
+- Performance optimizations
+
+## 📞 Support
+
+For issues or questions:
+1. Check the troubleshooting section above
+2. Review API documentation for the specific service
+3. Check browser/server console logs
+
+---
+
+**Built with ❤️ using AI-powered development**
